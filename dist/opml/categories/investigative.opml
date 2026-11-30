@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Category: investigative</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Mon, 30 Nov 2026 18:19:02 GMT</dateCreated>
   </head>
   <body>
     <outline type="rss" text="Al Jazeera Investigations" title="Al Jazeera Investigations" xmlUrl="https://www.aljazeera.com/xml/rss/all.xml?level=3&amp;cat_id=/programs/investigative-unit" />
@@ -10,7 +10,7 @@
     <outline type="rss" text="Bellingcat" title="Bellingcat" xmlUrl="https://www.bellingcat.com/feed/" />
     <outline type="rss" text="Confidencial" title="Confidencial" xmlUrl="https://confidencial.digital/feed" />
     <outline type="rss" text="ICIJ" title="ICIJ" xmlUrl="https://www.icij.org/feed/" />
-    <outline type="rss" text="IDL-Reporteros" title="IDL-Reporteros" xmlUrl="https://idl-reporteros.pe/feed" />
+    <outline type="rss" text="IDL-Reporteros" title="IDL-Reporteros" xmlUrl="https://www.idl-reporteros.pe/feed/" />
     <outline type="rss" text="Newslaundry" title="Newslaundry" xmlUrl="https://www.newslaundry.com/stories.rss" />
     <outline type="rss" text="OCCRP" title="OCCRP" xmlUrl="https://www.occrp.org/en/feed/" />
     <outline type="rss" text="Pie de Página" title="Pie de Página" xmlUrl="https://piedepagina.mx/feed" />

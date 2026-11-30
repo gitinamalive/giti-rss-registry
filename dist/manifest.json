@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.1.0",
   "generatorVersion": "1.2.0",
-  "sourceCommit": "c757db8cd989fe2a94ce9352653f114ad01a505b",
-  "sourceChecksum": "dc614d0feeb7a8f37fc847587ae9acdd1c9373b5f4d5de73143739df3bd90a41",
-  "generatedAt": "2026-11-02T05:38:09.787Z",
-  "registryRevision": "dc614d0feeb7a8f37fc847587ae9acdd1c9373b5f4d5de73143739df3bd90a41",
+  "sourceCommit": "8890536bd1dafc077dbf785393e9015ecf03164a",
+  "sourceChecksum": "c44006bba8ee82fc73f35eee6f0fe2f6856e400bd4c5ec9f53ad63cdc1ce52ed",
+  "generatedAt": "2026-11-30T18:19:02.579Z",
+  "registryRevision": "c44006bba8ee82fc73f35eee6f0fe2f6856e400bd4c5ec9f53ad63cdc1ce52ed",
   "healthRevision": "7e01ad22a3364d1f0fa19a45598e6afac6651ddb035584fa8b153b70b882d716",
   "artifactCounts": {
     "feeds": 456,
@@ -17,51 +17,51 @@
   },
   "artifacts": {
     "feeds.json": {
-      "sha256": "47b89691c6ed1eaceeb16ef1dfaad3837061360d82bf6e77089238f5cf491931",
-      "bytes": 195319
+      "sha256": "9c415e8652c6ee34341bd21e8d2953e862def341ec22e3d889f938c019b33c73",
+      "bytes": 195330
     },
     "feeds.csv": {
-      "sha256": "980d1c033212699c1b4d360697f83ed8d97b8c034667af2bc0652c730325845d",
-      "bytes": 101068
+      "sha256": "d3d7f06d444e29411470a863efa7c69850949e953ec1253a45a1c6efbc872381",
+      "bytes": 101079
     },
     "countries.json": {
       "sha256": "f4168dbed68375d788aa8eb5f9f5fd64afad156c49a139b04acc2e2702bb0a5a",
       "bytes": 4261
     },
     "by-country.json": {
-      "sha256": "d204d44ac9becc7173b8e7b0d2c1a2e937998c41cde0a8fef9d1c2fcc5212b73",
-      "bytes": 729996
+      "sha256": "7990dcaaaa010008173ec22eb198f103c83f89f42c0b7520e0a07d1d81d639d1",
+      "bytes": 730007
     },
     "by-category.json": {
-      "sha256": "f41445099448c9b2eb513fb2c20028e01af313da99ade94958f3461d6acc8679",
-      "bytes": 209889
+      "sha256": "636c0ae5c0c7a4284c4c15e56c40eb8d80f531676b31743df1d3c1f5d3b17a83",
+      "bytes": 209900
     },
     "by-publisher.json": {
-      "sha256": "e81340ce9554a7bc8db1f3b8a474bbe3e0d0977690cd809f69fddc8d635b105a",
-      "bytes": 219500
+      "sha256": "4a93fb0a3f19ccf4fca6104b110e545a95be0d95282a5f47649cf4cbcfd8332c",
+      "bytes": 219511
     },
     "by-language.json": {
-      "sha256": "ba8ef64735fb15920d7d8c2b395201080c47845208578c753c99ffc66d67482d",
-      "bytes": 210151
+      "sha256": "91d6025a1b0de5cf149ada08cc67ab937fed2601ae6edd16dea22cdba3f57f9d",
+      "bytes": 210162
     },
     "coverage-matrix.json": {
-      "sha256": "c16bf7d65125ffef4927846d3bd1665c95e58284db236df28edfce65cf198021",
-      "bytes": 819227
+      "sha256": "148832057536d2d19f8e6e092ecab4dff1c4fe25942cf4323bc35843001561f6",
+      "bytes": 819238
     },
     "feeds-health.json": {
       "sha256": "7e01ad22a3364d1f0fa19a45598e6afac6651ddb035584fa8b153b70b882d716",
       "bytes": 272397
     },
     "duplicate-report.json": {
-      "sha256": "daf4230879f4120f3844c1c584e593def981ec2559af4b3629d176da0e6c7744",
+      "sha256": "2ad91b14b78743a889329d47459c672119afac80ca80b29500c9e8b07d9bfa9c",
       "bytes": 164
     },
     "opml/all.opml": {
-      "sha256": "b993f6953cb32fcd4655f5d49f77748c5ac9025ba96f8e8656ab2544843f83ec",
-      "bytes": 54022
+      "sha256": "44487d6a8562b7b2e62a27342512235849b9a636d074cbb15868b5fdbc2691fd",
+      "bytes": 54033
     },
     "index.html": {
-      "sha256": "c43e3434faa67009e9d60b9f22f8541b0c511d62bfe42caf815a8a1b6552a009",
+      "sha256": "b0e87be472dc048402532f3c7873e1a59537771707551f465b13bc312a76c0d7",
       "bytes": 18365
     },
     "styles.css": {
