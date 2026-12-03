@@ -29,6 +29,7 @@ export interface FeedEntry {
   notes?: string;
   description?: string;
   coverageType?: CoverageType;
+  homeCountry?: string;             // ISO 3166-1 alpha-2 uppercase publisher home, for regional feeds
   publisherCountries?: string[];    // ISO 3166-1 alpha-2 uppercase (+ XK)
   governance?: EditorialGovernance;
   operatingCircumstance?: OperatingCircumstance;

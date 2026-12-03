@@ -157,6 +157,11 @@
         "coverageType": {
           "$ref": "#/$defs/CoverageType"
         },
+        "homeCountry": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "The publisher's actual home country when it differs from its declared coverage list (for example a regional feed covering many countries)."
+        },
         "publisherCountries": {
           "type": "array",
           "items": {

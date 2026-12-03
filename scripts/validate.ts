@@ -176,6 +176,14 @@ export function validateFeedEntry(feed: FeedEntry, index: number): FeedValidatio
         errors.push(`${prefix}.sourceRole not allowed: ${feed.sourceRole}`);
     }
 
+    if (feed.homeCountry !== undefined) {
+        if (!isIsoCountryCode(feed.homeCountry)) {
+            errors.push(`${prefix}.homeCountry has invalid ISO format: ${feed.homeCountry}`);
+        } else if (!isValidIsoCountryCode(feed.homeCountry)) {
+            errors.push(`${prefix}.homeCountry has unrecognized ISO-3166 alpha-2 code: ${feed.homeCountry}`);
+        }
+    }
+
     if (feed.publisherCountries !== undefined) {
         if (!Array.isArray(feed.publisherCountries)) {
             errors.push(`${prefix}.publisherCountries must be an array`);
