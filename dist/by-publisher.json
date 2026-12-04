@@ -235,7 +235,9 @@
       "mediaType": "digital",
       "format": "rss",
       "homepage": "https://www.africanews.com",
-      "description": "Pan-African news in English and French, part of the Euronews network"
+      "description": "Pan-African news in English and French, part of the Euronews network",
+      "coverageType": "regional",
+      "homeCountry": "FR"
     }
   ],
   "Ahewar.org": [
@@ -379,6 +381,7 @@
       "region": "Africa",
       "perspective": "state-affiliated",
       "coverageType": "regional",
+      "homeCountry": "QA",
       "description": "English-language Al Jazeera reporting from Africa and international news with African relevance.",
       "notes": "Al Jazeera is funded by the Qatari government through the Qatar Media Corporation. Editorial independence is debated — RSF notes it 'reflects the Qatari government's viewpoint on regional issues' while acknowledging its professional journalism standards. Per CONTRIBUTING.md policy, labeled state-affiliated with this rationale documented. The network-wide RSS feed is mapped to African countries because the site maintains a dedicated Africa section; monitor feed-level filtering after ingestion.\n\nSources:\n  [1] https://www.aljazeera.com/xml/rss/all.xml\n  [2] https://www.aljazeera.com/africa/"
     },
@@ -473,7 +476,8 @@
       ],
       "category": "world",
       "mediaType": "digital",
-      "format": "rdf"
+      "format": "rdf",
+      "coverageType": "regional"
     }
   ],
   "Almomento.net": [
@@ -1009,6 +1013,7 @@
       "description": "English-language BBC reporting from across Africa, including politics, conflict, society, health, business, and culture.",
       "region": "Africa",
       "coverageType": "regional",
+      "homeCountry": "GB",
       "perspective": "regional",
       "notes": "BBC Africa is a high-credibility regional fallback with broad English-language coverage. The RSS endpoint responds as XML; the web research tool could not render the XML payload, so live item parsing remains a runtime verification task.\n\nSources:\n  [1] https://feeds.bbci.co.uk/news/world/africa/rss.xml\n  [2] https://www.bbc.com/news/world/africa"
     },
@@ -1114,6 +1119,8 @@
       "mediaType": "broadcast",
       "format": "rss",
       "alwaysSchedule": true,
+      "coverageType": "regional",
+      "homeCountry": "GB",
       "perspective": "regional",
       "notes": "BBC regional bureau covering 15 Middle Eastern countries. BBC is the world's leading public service broadcaster, funded by the UK license fee with editorial independence enshrined in its Royal Charter. RSF ranks UK 24/180.\n\nSources:\n  [1] https://rsf.org/en/country/united-kingdom\n  [2] https://www.bbc.com/aboutthebbc/governance/charter"
     }
@@ -1971,6 +1978,7 @@
       "description": "English-language Deutsche Welle reporting, analysis, and multimedia coverage from Africa.",
       "region": "Africa",
       "coverageType": "regional",
+      "homeCountry": "DE",
       "perspective": "regional",
       "notes": "DW Africa is a high-credibility international broadcaster with dedicated Africa programming and reporting. The RSS endpoint responds as XML; the web research tool could not render the XML payload, so live item parsing remains a runtime verification task.\n\nSources:\n  [1] https://rss.dw.com/rdf/rss-en-africa\n  [2] https://www.dw.com/en/africa/s-12756"
     },
@@ -2361,7 +2369,9 @@
       ],
       "category": "europe",
       "mediaType": "digital",
-      "format": "rss"
+      "format": "rss",
+      "coverageType": "regional",
+      "homeCountry": "FR"
     }
   ],
   "European Space Agency": [
@@ -2399,7 +2409,9 @@
       "mediaType": "digital",
       "format": "rss",
       "homepage": "https://www.esa.int",
-      "description": "European Space Agency top news on space science and exploration."
+      "description": "European Space Agency top news on space science and exploration.",
+      "coverageType": "regional",
+      "homeCountry": "FR"
     }
   ],
   "Expressen": [
@@ -2662,6 +2674,7 @@
       "description": "French-language France 24 reporting and analysis from across Africa.",
       "region": "Africa",
       "coverageType": "regional",
+      "homeCountry": "FR",
       "perspective": "regional",
       "notes": "France 24 Afrique provides a French-language regional perspective for countries where local RSS coverage is limited. The RSS endpoint returned an HTTP response but was blocked from HTML rendering during vetting; live XML and proxy accessibility remain verification tasks.\n\nSources:\n  [1] https://www.france24.com/fr/afrique/rss\n  [2] https://www.france24.com/fr/afrique/"
     },
@@ -4201,7 +4214,9 @@
       ],
       "category": "world",
       "mediaType": "digital",
-      "format": "rss"
+      "format": "rss",
+      "coverageType": "regional",
+      "homeCountry": "UY"
     }
   ],
   "MercoPress Argentina": [
@@ -5504,6 +5519,8 @@
       "format": "rss",
       "mediaType": "radio",
       "alwaysSchedule": true,
+      "coverageType": "regional",
+      "homeCountry": "NZ",
       "perspective": "regional",
       "description": "Radio New Zealand Pacific service. Regional aggregator covering 14 Pacific island nations"
     }

@@ -91,6 +91,8 @@ export interface FeedEntry {
   notes?: string;
   description?: string;
   coverageType?: CoverageType;
+  /** Publisher home country (ISO 3166-1 alpha-2) when it differs from the declared coverage list. */
+  homeCountry?: string;
   publisherCountries?: string[];
   governance?: EditorialGovernance;
   operatingCircumstance?: OperatingCircumstance;
