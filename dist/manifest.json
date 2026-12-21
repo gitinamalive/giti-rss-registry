@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.1.0",
   "generatorVersion": "1.2.0",
-  "sourceCommit": "8f37a669f4a0a2dfe047edbfcf01b0e54f270497",
+  "sourceCommit": "3bbd39fee3d603a78b6e969e92a4adeb86e672a7",
   "sourceChecksum": "ce31fdfe20f16be4b030147dba22324e38909de45ab8c4e4d6a2785ab13c7f4f",
   "generatedAt": "2026-11-02T05:38:09.787Z",
   "registryRevision": "ce31fdfe20f16be4b030147dba22324e38909de45ab8c4e4d6a2785ab13c7f4f",
-  "healthRevision": "2034c48a5c21aec2540575a85243ccc3672475ea7fcc38396001fea055acdfcd",
+  "healthRevision": "df7116800dde3d30a7b1b496ed469480655cb2c31482c298e067ce689aec28c1",
   "artifactCounts": {
     "feeds": 456,
     "countries": 206,
@@ -49,8 +49,8 @@
       "bytes": 835019
     },
     "feeds-health.json": {
-      "sha256": "2034c48a5c21aec2540575a85243ccc3672475ea7fcc38396001fea055acdfcd",
-      "bytes": 272453
+      "sha256": "df7116800dde3d30a7b1b496ed469480655cb2c31482c298e067ce689aec28c1",
+      "bytes": 272512
     },
     "duplicate-report.json": {
       "sha256": "3b8dabe60bf294689dc99c35cfff38b1df305fb42cc6a230f3049c4a438e832c",
