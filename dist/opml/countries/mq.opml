@@ -2,9 +2,11 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: MQ</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
+    <outline type="rss" text="Antilla" title="Antilla" xmlUrl="https://antilla-martinique.com/feed/" />
     <outline type="rss" text="France-Antilles Martinique" title="France-Antilles Martinique" xmlUrl="https://www.martinique.franceantilles.fr/actualite/rss.xml" />
+    <outline type="rss" text="Martinique la 1ère" title="Martinique la 1ère" xmlUrl="https://la1ere.franceinfo.fr/martinique/actu/rss" />
   </body>
 </opml>

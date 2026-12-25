@@ -2,9 +2,9 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: BM</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
-    <outline type="rss" text="Bernews" title="Bernews" xmlUrl="https://bernews.com/tag/rory-field/feed/" />
+    <outline type="rss" text="Bernews" title="Bernews" xmlUrl="https://bernews.com/feed/" />
   </body>
 </opml>
