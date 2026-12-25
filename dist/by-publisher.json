@@ -1865,7 +1865,7 @@
       "id": "daily-news-egypt-98182a83",
       "name": "Daily News Egypt",
       "publisher": "Daily News Egypt",
-      "url": "https://www.dailynewsegypt.com/feed",
+      "url": "https://dailynewsegypt.com/feed/",
       "language": "en",
       "countries": [
         "EG"
@@ -2563,7 +2563,7 @@
       "id": "esa-top-news-7fed9242",
       "name": "ESA Top News",
       "publisher": "European Space Agency",
-      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
+      "url": "https://www.esa.int/rss/science.rss",
       "language": "en",
       "countries": [
         "FR",
@@ -3349,7 +3349,7 @@
       "id": "hyperallergic-9f2a3d5b",
       "name": "Hyperallergic",
       "publisher": "Hyperallergic",
-      "url": "https://hyperallergic.com/rss/",
+      "url": "https://hyperallergic.com/latest/rss/",
       "language": "en",
       "countries": [
         "US"
@@ -3366,7 +3366,7 @@
       "id": "idl-reporteros-3c4aeebf",
       "name": "IDL-Reporteros",
       "publisher": "IDL-Reporteros",
-      "url": "https://idl-reporteros.pe/feed",
+      "url": "https://www.idl-reporteros.pe/feed/",
       "homepage": "https://idl-reporteros.pe",
       "language": "es",
       "countries": [
@@ -5823,7 +5823,7 @@
       "id": "radio-canada-d7774cd1",
       "name": "Radio-Canada Info",
       "publisher": "Radio-Canada",
-      "url": "https://ici.radio-canada.ca/rss/4159",
+      "url": "https://ici.radio-canada.ca/info/rss/info",
       "language": "fr",
       "countries": [
         "CA"
@@ -6551,7 +6551,7 @@
       "id": "sportico-4d9e7f1b",
       "name": "Sportico",
       "publisher": "Sportico",
-      "url": "https://sportico.com/feed/",
+      "url": "https://www.sportico.com/feed/",
       "language": "en",
       "countries": [
         "US"
@@ -6738,7 +6738,7 @@
       "id": "tabnak-b30db155",
       "name": "Tabnak",
       "publisher": "Tabnak",
-      "url": "https://www.tabnak.ir/fa/rss/allnews",
+      "url": "https://tabnak.ir/fa/rss/allnews",
       "language": "fa",
       "countries": [
         "IR"
@@ -8322,7 +8322,7 @@
       "id": "zdnet-e1426035",
       "name": "ZDNet",
       "publisher": "ZDNet",
-      "url": "https://www.zdnet.com/news/rss.xml",
+      "url": "https://www.zdnet.com/rss/news/",
       "language": "en",
       "countries": [
         "US"

@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: GB</title>
-    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:52:49 GMT</dateCreated>
   </head>
   <body>
     <outline type="rss" text="Apollo Magazine" title="Apollo Magazine" xmlUrl="https://www.apollomagazine.com/feed/" />
@@ -21,7 +21,7 @@
     <outline type="rss" text="Carbon Brief" title="Carbon Brief" xmlUrl="https://www.carbonbrief.org/feed/" />
     <outline type="rss" text="Climate Home News" title="Climate Home News" xmlUrl="https://www.climatechangenews.com/feed/" />
     <outline type="rss" text="Daily Mail" title="Daily Mail" xmlUrl="https://www.dailymail.com/articles.rss" />
-    <outline type="rss" text="ESA Top News" title="ESA Top News" xmlUrl="https://www.esa.int/rssfeed/Our_Activities/Space_Science" />
+    <outline type="rss" text="ESA Top News" title="ESA Top News" xmlUrl="https://www.esa.int/rss/science.rss" />
     <outline type="rss" text="Euronews" title="Euronews" xmlUrl="https://www.euronews.com/rss?format=xml" />
     <outline type="rss" text="Financial Times — World News" title="Financial Times — World News" xmlUrl="https://www.ft.com/world?format=rss" />
     <outline type="rss" text="Frieze" title="Frieze" xmlUrl="https://frieze.com/feed/rss.xml" />
