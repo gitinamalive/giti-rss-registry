@@ -2,9 +2,11 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: PK</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
     <outline type="rss" text="Daily Express" title="Daily Express" xmlUrl="https://feeds.feedburner.com/daily-express-news-showbiz" />
+    <outline type="rss" text="Dawn" title="Dawn" xmlUrl="https://www.dawn.com/feeds/home" />
+    <outline type="rss" text="The Express Tribune" title="The Express Tribune" xmlUrl="https://tribune.com.pk/feed/home" />
   </body>
 </opml>

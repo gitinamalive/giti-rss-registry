@@ -2,9 +2,9 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: TL</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
-    <outline type="rss" text="Tatoli" title="Tatoli" xmlUrl="https://www.tatoli.tl/en/feed/" />
+    <outline type="rss" text="Tatoli" title="Tatoli" xmlUrl="https://en.tatoli.tl/feed/" />
   </body>
 </opml>

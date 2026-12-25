@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Category: world</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
     <outline type="rss" text="24.kg" title="24.kg" xmlUrl="https://24.kg/rss/" />
@@ -12,6 +12,8 @@
     <outline type="rss" text="ABC Color" title="ABC Color" xmlUrl="https://www.abc.com.py/arc/outboundfeeds/rss/nacionales/" />
     <outline type="rss" text="ABC News" title="ABC News" xmlUrl="https://www.abc.net.au/news/feed/51120/rss.xml" />
     <outline type="rss" text="Actu Cameroun" title="Actu Cameroun" xmlUrl="https://actucameroun.com/feed/" />
+    <outline type="rss" text="Actualite.cd" title="Actualite.cd" xmlUrl="https://actualite.cd/rss.xml" />
+    <outline type="rss" text="Addis Fortune" title="Addis Fortune" xmlUrl="https://addisfortune.news/feed" />
     <outline type="rss" text="Africanews" title="Africanews" xmlUrl="https://www.africanews.com/feed/rss" />
     <outline type="rss" text="Ahewar.org" title="Ahewar.org" xmlUrl="https://www.ahewar.org/rss/default.asp?lt=7" />
     <outline type="rss" text="AhoraEG" title="AhoraEG" xmlUrl="https://ahoraeg.com/feed/" />
@@ -24,12 +26,14 @@
     <outline type="rss" text="Animal Político" title="Animal Político" xmlUrl="https://animalpolitico.com/feed/" />
     <outline type="rss" text="Antigua Newsroom" title="Antigua Newsroom" xmlUrl="https://antiguanewsroom.com/feed/" />
     <outline type="rss" text="Antigua Observer" title="Antigua Observer" xmlUrl="https://antiguaobserver.com/feed/" />
+    <outline type="rss" text="Antilla" title="Antilla" xmlUrl="https://antilla-martinique.com/feed/" />
     <outline type="rss" text="Arab News" title="Arab News" xmlUrl="https://www.arabnews.com/rss.xml" />
     <outline type="rss" text="Asahi Shimbun" title="Asahi Shimbun" xmlUrl="https://rss.asahi.com/rss/asahi/newsheadlines.rdf" />
     <outline type="rss" text="Asahi Shimbun — Japanese" title="Asahi Shimbun — Japanese" xmlUrl="https://www.asahi.com/rss/asahi/newsheadlines.rdf" />
     <outline type="rss" text="Asharq Al-Awsat" title="Asharq Al-Awsat" xmlUrl="https://aawsat.com/feed" />
     <outline type="rss" text="Asia-Plus" title="Asia-Plus" xmlUrl="https://asiaplus.news/en/feed/" />
     <outline type="rss" text="Asmarino Independent" title="Asmarino Independent" xmlUrl="https://asmarino.com/?format=feed&amp;type=rss" />
+    <outline type="rss" text="Awate" title="Awate" xmlUrl="https://awate.com/feed/" />
     <outline type="rss" text="Azadi Radio Pashto" title="Azadi Radio Pashto" xmlUrl="https://pa.azadiradio.com/api/epiqq" />
     <outline type="rss" text="Bahamas Press" title="Bahamas Press" xmlUrl="https://www.bahamaspress.com/feed/" />
     <outline type="rss" text="Bahrain Mirror" title="Bahrain Mirror" xmlUrl="https://bahrainmirror.com/rss.xml" />
@@ -40,11 +44,13 @@
     <outline type="rss" text="BBC News - Middle East" title="BBC News - Middle East" xmlUrl="https://feeds.bbci.co.uk/news/world/middle_east/rss.xml" />
     <outline type="rss" text="BBC News Africa" title="BBC News Africa" xmlUrl="https://feeds.bbci.co.uk/news/world/africa/rss.xml" />
     <outline type="rss" text="BBC Russian" title="BBC Russian" xmlUrl="https://feeds.bbci.co.uk/russian/rss.xml" />
-    <outline type="rss" text="Bernews" title="Bernews" xmlUrl="https://bernews.com/tag/rory-field/feed/" />
+    <outline type="rss" text="Bernews" title="Bernews" xmlUrl="https://bernews.com/feed/" />
+    <outline type="rss" text="Bhutan Broadcasting Service" title="Bhutan Broadcasting Service" xmlUrl="https://www.bbs.bt/feed/" />
     <outline type="rss" text="BioBioChile" title="BioBioChile" xmlUrl="https://feeds.feedburner.com/radiobiobio/NNeJ" />
     <outline type="rss" text="Blic" title="Blic" xmlUrl="https://www.blic.rs/rss/danasnje-vesti" />
     <outline type="rss" text="Breaking Belize News" title="Breaking Belize News" xmlUrl="https://www.breakingbelizenews.com/feed/" />
     <outline type="rss" text="Buenos Aires Times" title="Buenos Aires Times" xmlUrl="https://www.batimes.com.ar/feed" />
+    <outline type="rss" text="Capital Ethiopia" title="Capital Ethiopia" xmlUrl="https://capitalethiopia.com/feed/" />
     <outline type="rss" text="Carta de Moçambique" title="Carta de Moçambique" xmlUrl="https://cartamz.com/feed/" />
     <outline type="rss" text="Cayman News Service" title="Cayman News Service" xmlUrl="https://caymannewsservice.com/feed/" />
     <outline type="rss" text="CBC News" title="CBC News" xmlUrl="https://www.cbc.ca/cmlink/rss-topstories" />
@@ -67,9 +73,11 @@
     <outline type="rss" text="Daily News Egypt" title="Daily News Egypt" xmlUrl="https://www.dailynewsegypt.com/feed" />
     <outline type="rss" text="Daily NK" title="Daily NK" xmlUrl="https://www.dailynk.com/english/feed/" />
     <outline type="rss" text="Dainik Bhaskar" title="Dainik Bhaskar" xmlUrl="https://www.bhaskar.com/rss-feed/" />
+    <outline type="rss" text="Dawn" title="Dawn" xmlUrl="https://www.dawn.com/feeds/home" />
     <outline type="rss" text="Day.az" title="Day.az" xmlUrl="https://news.day.az/rss/all.rss" />
     <outline type="rss" text="Deutsche Welle (DW) Africa" title="Deutsche Welle (DW) Africa" xmlUrl="https://rss.dw.com/rdf/rss-en-africa" />
     <outline type="rss" text="Dnevnik.ba" title="Dnevnik.ba" xmlUrl="https://www.dnevnik.ba/rss.xml" />
+    <outline type="rss" text="Doha News" title="Doha News" xmlUrl="https://dohanews.co/feed/" />
     <outline type="rss" text="Dominica News" title="Dominica News" xmlUrl="https://dominicanewsonline.com/news/feed/" />
     <outline type="rss" text="Donga Sports" title="Donga Sports" xmlUrl="https://rss.donga.com/sports.xml" />
     <outline type="rss" text="DVB English" title="DVB English" xmlUrl="https://english.dvb.no/feed/" />
@@ -99,6 +107,7 @@
     <outline type="rss" text="Giornale.sm" title="Giornale.sm" xmlUrl="https://giornalesm.com/feed/" />
     <outline type="rss" text="Global News" title="Global News" xmlUrl="https://globalnews.ca/feed/" />
     <outline type="rss" text="Guineenews" title="Guineenews" xmlUrl="https://guineenews.org/feed/" />
+    <outline type="rss" text="Gulf Times" title="Gulf Times" xmlUrl="https://www.gulf-times.com/rssFeed/0" />
     <outline type="rss" text="Gulf Today - Latest" title="Gulf Today - Latest" xmlUrl="https://www.gulftoday.ae/rssFeed/0/" />
     <outline type="rss" text="Haiti Libre" title="Haiti Libre" xmlUrl="https://www.haitilibre.com/rss-flash-en.xml" />
     <outline type="rss" text="Hespress" title="Hespress" xmlUrl="https://www.hespress.com/feed/index.rss" />
@@ -141,6 +150,7 @@
     <outline type="rss" text="Malay Mail" title="Malay Mail" xmlUrl="https://www.malaymail.com/feed/rss/malaysia" />
     <outline type="rss" text="Malaysiakini" title="Malaysiakini" xmlUrl="https://www.malaysiakini.com/en/rss/news.rss" />
     <outline type="rss" text="Mareb Press" title="Mareb Press" xmlUrl="https://marebpress.net/news_rss.php" />
+    <outline type="rss" text="Martinique la 1ère" title="Martinique la 1ère" xmlUrl="https://la1ere.franceinfo.fr/martinique/actu/rss" />
     <outline type="rss" text="Matangi Tonga" title="Matangi Tonga" xmlUrl="https://matangitonga.to/rss.xml" />
     <outline type="rss" text="Maurice Info" title="Maurice Info" xmlUrl="https://maurice-info.mu/feed" />
     <outline type="rss" text="Meduza" title="Meduza" xmlUrl="https://meduza.io/rss/all" />
@@ -187,6 +197,8 @@
     <outline type="rss" text="Prensa Libre" title="Prensa Libre" xmlUrl="https://www.prensalibre.com/feed" />
     <outline type="rss" text="Quds News Network" title="Quds News Network" xmlUrl="https://qudsn.co/rss" />
     <outline type="rss" text="Radio Farda" title="Radio Farda" xmlUrl="https://www.radiofarda.com/api/zmoqpl-vomx-tpeykim" />
+    <outline type="rss" text="Radio Kiribati" title="Radio Kiribati" xmlUrl="https://bpa.org.ki/feed/" />
+    <outline type="rss" text="Radio Okapi" title="Radio Okapi" xmlUrl="https://www.radiookapi.net/feed" />
     <outline type="rss" text="Radio-Canada Info" title="Radio-Canada Info" xmlUrl="https://ici.radio-canada.ca/rss/4159" />
     <outline type="rss" text="Real Equatorial Guinea" title="Real Equatorial Guinea" xmlUrl="https://realequatorialguinea.com/feed/" />
     <outline type="rss" text="Reforma.com" title="Reforma.com" xmlUrl="https://www.reforma.com/rss/portada.xml" />
@@ -205,6 +217,7 @@
     <outline type="rss" text="SCMP China" title="SCMP China" xmlUrl="https://www.scmp.com/rss/91/feed" />
     <outline type="rss" text="Scroll.in" title="Scroll.in" xmlUrl="https://feeds.feedburner.com/ScrollinArticles.rss" />
     <outline type="rss" text="Searchlight" title="Searchlight" xmlUrl="https://www.searchlight.vc/feed/" />
+    <outline type="rss" text="Shabait" title="Shabait" xmlUrl="https://shabait.com/feed/" />
     <outline type="rss" text="Shorouk" title="Shorouk" xmlUrl="https://www.shorouknews.com/columns/rss/" />
     <outline type="rss" text="Sky News Arabia" title="Sky News Arabia" xmlUrl="https://www.skynewsarabia.com/web/feed" />
     <outline type="rss" text="Solomon Times" title="Solomon Times" xmlUrl="https://www.solomontimes.com/rss/latest-news.xml" />
@@ -220,11 +233,13 @@
     <outline type="rss" text="Tabnak" title="Tabnak" xmlUrl="https://www.tabnak.ir/fa/rss/allnews" />
     <outline type="rss" text="Tahiti Infos" title="Tahiti Infos" xmlUrl="https://www.tahiti-infos.com/xml/syndication.rss" />
     <outline type="rss" text="TASS" title="TASS" xmlUrl="https://tass.com/rss/v2.xml" />
-    <outline type="rss" text="Tatoli" title="Tatoli" xmlUrl="https://www.tatoli.tl/en/feed/" />
+    <outline type="rss" text="Tatoli" title="Tatoli" xmlUrl="https://en.tatoli.tl/feed/" />
     <outline type="rss" text="Tchad Infos" title="Tchad Infos" xmlUrl="https://tchadinfos.com/feed" />
     <outline type="rss" text="Tehran Times" title="Tehran Times" xmlUrl="https://www.tehrantimes.com/rss" />
     <outline type="rss" text="Tela Non" title="Tela Non" xmlUrl="https://www.telanon.info/feed/" />
     <outline type="rss" text="Tengri News" title="Tengri News" xmlUrl="https://tengrinews.kz/news.rss" />
+    <outline type="rss" text="The Bhutanese" title="The Bhutanese" xmlUrl="https://thebhutanese.bt/feed/" />
+    <outline type="rss" text="The Express Tribune" title="The Express Tribune" xmlUrl="https://tribune.com.pk/feed/home" />
     <outline type="rss" text="The Guardian - Iran" title="The Guardian - Iran" xmlUrl="https://www.theguardian.com/world/iran/rss" />
     <outline type="rss" text="The Hindu" title="The Hindu" xmlUrl="https://www.thehindu.com/news/national/feeder/default.rss" />
     <outline type="rss" text="The Independent Uganda" title="The Independent Uganda" xmlUrl="https://www.independent.co.ug/feed/" />
@@ -245,6 +260,7 @@
     <outline type="rss" text="The Voice SLU" title="The Voice SLU" xmlUrl="https://thevoiceslu.com/feed/" />
     <outline type="rss" text="The Wire Hindi" title="The Wire Hindi" xmlUrl="https://thewirehindi.com/feed" />
     <outline type="rss" text="Times of Central Asia" title="Times of Central Asia" xmlUrl="https://timesca.com/feed/" />
+    <outline type="rss" text="Times of Eswatini" title="Times of Eswatini" xmlUrl="https://times.co.sz/feed/" />
     <outline type="rss" text="Times of India" title="Times of India" xmlUrl="https://timesofindia.indiatimes.com/rssfeedstopstories.cms" />
     <outline type="rss" text="Times of Oman" title="Times of Oman" xmlUrl="https://timesofoman.com/feed" />
     <outline type="rss" text="Tirana Times" title="Tirana Times" xmlUrl="https://www.tiranatimes.com/feed/" />

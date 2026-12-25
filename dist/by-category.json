@@ -777,6 +777,22 @@
       "format": "rss"
     },
     {
+      "id": "err-news-a24b9283",
+      "name": "ERR News",
+      "publisher": "ERR News",
+      "url": "https://news.err.ee/rss",
+      "language": "en",
+      "countries": [
+        "EE"
+      ],
+      "category": "europe",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://news.err.ee",
+      "description": "English service of the Estonian public broadcaster.",
+      "coverageType": "national"
+    },
+    {
       "id": "euronews-698617a6",
       "name": "Euronews",
       "publisher": "Euronews",
@@ -888,7 +904,7 @@
       "id": "in-gr-0b923e1f",
       "name": "in.gr",
       "publisher": "in.gr",
-      "url": "https://rss.in.gr/Netvolution.Site.Engine.PageHandler.axd?rid=2&pid=250&la=1&si=1",
+      "url": "https://www.in.gr/feed/",
       "language": "el",
       "countries": [
         "GR"
@@ -976,6 +992,38 @@
       "format": "rss"
     },
     {
+      "id": "lrt-7ed3a685",
+      "name": "LRT",
+      "publisher": "LRT",
+      "url": "https://www.lrt.lt/?rss",
+      "language": "lt",
+      "countries": [
+        "LT"
+      ],
+      "category": "europe",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://www.lrt.lt",
+      "description": "Lithuanian public broadcaster.",
+      "coverageType": "national"
+    },
+    {
+      "id": "lrt-english-0a64b34f",
+      "name": "LRT English",
+      "publisher": "LRT English",
+      "url": "https://www.lrt.lt/en/news-in-english?rss",
+      "language": "en",
+      "countries": [
+        "LT"
+      ],
+      "category": "europe",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://www.lrt.lt/en/news-in-english",
+      "description": "English service of the Lithuanian public broadcaster.",
+      "coverageType": "national"
+    },
+    {
       "id": "novinky-cz-70ca2807",
       "name": "Novinky.cz",
       "publisher": "Novinky.cz",
@@ -1018,7 +1066,7 @@
       "id": "postimees-9580dc13",
       "name": "Postimees",
       "publisher": "Postimees",
-      "url": "https://www.postimees.ee/rss/",
+      "url": "https://www.postimees.ee/rss",
       "language": "et",
       "countries": [
         "EE"
@@ -1119,6 +1167,22 @@
       "category": "europe",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "to-vima-f4d74726",
+      "name": "To Vima",
+      "publisher": "To Vima",
+      "url": "https://www.tovima.com/feed/",
+      "language": "en",
+      "countries": [
+        "GR"
+      ],
+      "category": "europe",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://www.tovima.com",
+      "description": "English edition of the Greek newspaper To Vima.",
+      "coverageType": "national"
     },
     {
       "id": "vg-nett-6174cf0d",
@@ -1645,6 +1709,22 @@
       "sourceRole": "reporting",
       "publisherDomain": "idl-reporteros.pe",
       "description": "IDL-Reporteros — landmark Peruvian independent non-profit investigative journalism center founded by Gustavo Gorriti."
+    },
+    {
+      "id": "inhlase-476ccc1f",
+      "name": "Inhlase",
+      "publisher": "Inhlase",
+      "url": "https://inhlase.com/feed/",
+      "language": "en",
+      "countries": [
+        "SZ"
+      ],
+      "category": "investigative",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://inhlase.com",
+      "description": "Eswatini investigative journalism outlet.",
+      "coverageType": "national"
     },
     {
       "id": "newslaundry-cf4114ce",
@@ -3076,6 +3156,38 @@
       "notes": "Actu Cameroun publishes frequent Cameroon-focused reporting and disclosed a 2024 one-month suspension following a decision by Cameroon’s National Communication Council; the outlet announced corrective measures before resuming publication. Retain normal cross-source checks for sensitive claims.\n\nSources:\n  [1] https://actucameroun.com/\n  [2] https://actucameroun.com/2024/07/10/communique-reprise-des-activites-dactu-cameroun/"
     },
     {
+      "id": "actualite-cd-929b727a",
+      "name": "Actualite.cd",
+      "publisher": "Actualite.cd",
+      "url": "https://actualite.cd/rss.xml",
+      "language": "fr",
+      "countries": [
+        "CD"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://actualite.cd",
+      "description": "Congolese digital news outlet.",
+      "coverageType": "national"
+    },
+    {
+      "id": "addis-fortune-2a8c78aa",
+      "name": "Addis Fortune",
+      "publisher": "Addis Fortune",
+      "url": "https://addisfortune.news/feed",
+      "language": "en",
+      "countries": [
+        "ET"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://addisfortune.news",
+      "description": "Ethiopian English-language business and news weekly.",
+      "coverageType": "national"
+    },
+    {
       "id": "africanews-754d5800",
       "name": "Africanews",
       "publisher": "Africanews",
@@ -3401,6 +3513,22 @@
       "id": "antigua-observer-c8da4558"
     },
     {
+      "id": "antilla-0eeffb10",
+      "name": "Antilla",
+      "publisher": "Antilla",
+      "url": "https://antilla-martinique.com/feed/",
+      "language": "fr",
+      "countries": [
+        "MQ"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://antilla-martinique.com",
+      "description": "Martinique news magazine.",
+      "coverageType": "national"
+    },
+    {
       "id": "arab-news-abec76d8",
       "name": "Arab News",
       "publisher": "Arab News",
@@ -3486,6 +3614,24 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "awate-88ce72a9",
+      "name": "Awate",
+      "publisher": "Awate",
+      "url": "https://awate.com/feed/",
+      "language": "en",
+      "countries": [
+        "ER"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://awate.com",
+      "description": "Eritrean diaspora news and opinion site, founded in 2000 in California.",
+      "coverageType": "national",
+      "perspective": "independent-exile",
+      "notes": "Reader-funded and politically opposed to the government in Asmara. Sources: https://awate.com/about-us ; https://library.columbia.edu/libraries/global/virtual-libraries/african_studies/countries/eritrea/gen.html"
     },
     {
       "id": "azadi-radio-pashto-63895036",
@@ -3717,7 +3863,7 @@
       "id": "bernews-da96a2c6",
       "name": "Bernews",
       "publisher": "Bernews",
-      "url": "https://bernews.com/tag/rory-field/feed/",
+      "url": "https://bernews.com/feed/",
       "language": "en",
       "countries": [
         "BM"
@@ -3725,6 +3871,23 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "bhutan-broadcasting-service-e88c0133",
+      "name": "Bhutan Broadcasting Service",
+      "publisher": "Bhutan Broadcasting Service",
+      "url": "https://www.bbs.bt/feed/",
+      "language": "en",
+      "countries": [
+        "BT"
+      ],
+      "category": "world",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://www.bbs.bt",
+      "description": "Bhutanese national radio and television broadcaster.",
+      "coverageType": "national",
+      "notes": "State-funded broadcaster."
     },
     {
       "id": "biobiochile-3fea126e",
@@ -3777,6 +3940,22 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "capital-ethiopia-5fa1b1fb",
+      "name": "Capital Ethiopia",
+      "publisher": "Capital Ethiopia",
+      "url": "https://capitalethiopia.com/feed/",
+      "language": "en",
+      "countries": [
+        "ET"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://capitalethiopia.com",
+      "description": "Ethiopian English-language business and news weekly.",
+      "coverageType": "national"
     },
     {
       "id": "carta-de-mo-ambique-221372ae",
@@ -4109,6 +4288,22 @@
       "description": "Dainik Bhaskar — one of India's largest Hindi-language daily newspapers."
     },
     {
+      "id": "dawn-ca9d5f8b",
+      "name": "Dawn",
+      "publisher": "Dawn",
+      "url": "https://www.dawn.com/feeds/home",
+      "language": "en",
+      "countries": [
+        "PK"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://www.dawn.com",
+      "description": "Pakistani English-language daily newspaper.",
+      "coverageType": "national"
+    },
+    {
       "id": "day-az-19d2d7f0",
       "name": "Day.az",
       "publisher": "Day.az",
@@ -4206,6 +4401,22 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "doha-news-e3205709",
+      "name": "Doha News",
+      "publisher": "Doha News",
+      "url": "https://dohanews.co/feed/",
+      "language": "en",
+      "countries": [
+        "QA"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://dohanews.co",
+      "description": "Qatari digital news outlet, founded in 2009.",
+      "coverageType": "national"
     },
     {
       "id": "dominica-news-6137b690",
@@ -4685,6 +4896,23 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "gulf-times-97904a32",
+      "name": "Gulf Times",
+      "publisher": "Gulf Times",
+      "url": "https://www.gulf-times.com/rssFeed/0",
+      "language": "en",
+      "countries": [
+        "QA"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://www.gulf-times.com",
+      "description": "Qatari English-language daily newspaper.",
+      "coverageType": "national",
+      "notes": "Described as pro-government; ownership is not publicly documented. Source: https://statemediamonitor.com/2025/07/gulf-publishing-and-printing-company/"
     },
     {
       "id": "gulf-today-6ef79262",
@@ -5296,6 +5524,22 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "martinique-la-1-re-0efd3eff",
+      "name": "Martinique la 1ère",
+      "publisher": "Martinique la 1ère",
+      "url": "https://la1ere.franceinfo.fr/martinique/actu/rss",
+      "language": "fr",
+      "countries": [
+        "MQ"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://la1ere.franceinfo.fr/martinique",
+      "description": "Martinique news from the France Télévisions overseas network.",
+      "coverageType": "national"
     },
     {
       "id": "matangi-tonga-f2283a76",
@@ -6003,6 +6247,39 @@
       "notes": "Radio Farda is funded by a grant from the U.S. Congress through the U.S. Agency for Global Media (USAGM). Under the U.S. International Broadcasting Act, journalists are legally protected by an editorial firewall from government interference."
     },
     {
+      "id": "broadcasting-and-publications-authority-f8fde973",
+      "name": "Radio Kiribati",
+      "publisher": "Broadcasting and Publications Authority",
+      "url": "https://bpa.org.ki/feed/",
+      "language": "en",
+      "countries": [
+        "KI"
+      ],
+      "category": "world",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://bpa.org.ki",
+      "description": "News from the Kiribati Broadcasting and Publications Authority.",
+      "coverageType": "national",
+      "notes": "State-owned broadcaster. Source: https://commbox.org/document/state-of-the-media-kiribati"
+    },
+    {
+      "id": "radio-okapi-f6de03ce",
+      "name": "Radio Okapi",
+      "publisher": "Radio Okapi",
+      "url": "https://www.radiookapi.net/feed",
+      "language": "fr",
+      "countries": [
+        "CD"
+      ],
+      "category": "world",
+      "mediaType": "broadcast",
+      "format": "rss",
+      "homepage": "https://www.radiookapi.net",
+      "description": "Congolese national radio network supported by the United Nations.",
+      "coverageType": "national"
+    },
+    {
       "id": "radio-canada-d7774cd1",
       "name": "Radio-Canada Info",
       "publisher": "Radio-Canada",
@@ -6310,6 +6587,24 @@
       "id": "searchlight-04417d8b"
     },
     {
+      "id": "shabait-ebf4804d",
+      "name": "Shabait",
+      "publisher": "Shabait",
+      "url": "https://shabait.com/feed/",
+      "language": "en",
+      "countries": [
+        "ER"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://shabait.com",
+      "description": "News site of the Eritrean Ministry of Information.",
+      "coverageType": "national",
+      "perspective": "state-affiliated",
+      "notes": "Operated by the Eritrean Ministry of Information. Source: https://library.columbia.edu/libraries/global/virtual-libraries/african_studies/countries/eritrea/gen.html"
+    },
+    {
       "id": "shorouk-1be484b3",
       "name": "Shorouk",
       "publisher": "Shorouk",
@@ -6533,7 +6828,7 @@
       "id": "tatoli-3cc2daf4",
       "name": "Tatoli",
       "publisher": "Tatoli",
-      "url": "https://www.tatoli.tl/en/feed/",
+      "url": "https://en.tatoli.tl/feed/",
       "language": "en",
       "countries": [
         "TL"
@@ -6604,6 +6899,38 @@
       "category": "world",
       "mediaType": "digital",
       "format": "rss"
+    },
+    {
+      "id": "the-bhutanese-4c80c417",
+      "name": "The Bhutanese",
+      "publisher": "The Bhutanese",
+      "url": "https://thebhutanese.bt/feed/",
+      "language": "en",
+      "countries": [
+        "BT"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://thebhutanese.bt",
+      "description": "Private Bhutanese newspaper, founded in 2012.",
+      "coverageType": "national"
+    },
+    {
+      "id": "the-express-tribune-fe167045",
+      "name": "The Express Tribune",
+      "publisher": "The Express Tribune",
+      "url": "https://tribune.com.pk/feed/home",
+      "language": "en",
+      "countries": [
+        "PK"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://tribune.com.pk",
+      "description": "Pakistani English-language daily newspaper.",
+      "coverageType": "national"
     },
     {
       "id": "the-guardian-8fe8409b",
@@ -6938,6 +7265,22 @@
       "perspective": "regional",
       "description": "English-language news covering Central Asia. Assigned TM only — KZ, KG, TJ, UZ have dedicated local feeds",
       "id": "times-of-central-asia-4cbf1866"
+    },
+    {
+      "id": "times-of-eswatini-6ca9892c",
+      "name": "Times of Eswatini",
+      "publisher": "Times of Eswatini",
+      "url": "https://times.co.sz/feed/",
+      "language": "en",
+      "countries": [
+        "SZ"
+      ],
+      "category": "world",
+      "mediaType": "digital",
+      "format": "rss",
+      "homepage": "https://times.co.sz",
+      "description": "Privately owned Eswatini daily newspaper.",
+      "coverageType": "national"
     },
     {
       "id": "times-of-india-96815df8",

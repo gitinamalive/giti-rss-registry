@@ -2,10 +2,12 @@
 <opml version="2.0">
   <head>
     <title>Giti RSS Registry — Country: LT</title>
-    <dateCreated>Mon, 02 Nov 2026 05:38:09 GMT</dateCreated>
+    <dateCreated>Fri, 25 Dec 2026 16:44:00 GMT</dateCreated>
   </head>
   <body>
     <outline type="rss" text="DELFI — Lithuania" title="DELFI — Lithuania" xmlUrl="https://feed.delfi.lt/v2/articles/7?format=rss" />
     <outline type="rss" text="Euronews" title="Euronews" xmlUrl="https://www.euronews.com/rss?format=xml" />
+    <outline type="rss" text="LRT" title="LRT" xmlUrl="https://www.lrt.lt/?rss" />
+    <outline type="rss" text="LRT English" title="LRT English" xmlUrl="https://www.lrt.lt/en/news-in-english?rss" />
   </body>
 </opml>
