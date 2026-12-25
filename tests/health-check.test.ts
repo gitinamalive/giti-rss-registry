@@ -218,6 +218,27 @@ describe('public redirect safety', () => {
         expect(isPublicIp(addr, 6)).toBe(true);
     });
 
+    // WordPress.com / WordPress VIP serve many publishers from 192.0.64.0/18.
+    it.each([
+        '192.0.66.2',
+        '192.0.78.25',
+        '192.0.1.1',
+        '192.0.3.1',
+    ])('accepts public IPv4 address %s next to the reserved 192.0.0.0/24 and 192.0.2.0/24', (addr) => {
+        expect(isPublicIp(addr, 4)).toBe(true);
+    });
+
+    it.each([
+        '192.0.0.1',
+        '192.0.0.255',
+        '192.0.2.1',
+        '192.0.2.255',
+        '192.168.0.1',
+        '192.168.66.2',
+    ])('rejects reserved or private IPv4 address %s', (addr) => {
+        expect(isPublicIp(addr, 4)).toBe(false);
+    });
+
     it('rejects DNS answers returning hex IPv4-mapped loopback (::ffff:7f00:1)', async () => {
         await expect(
             assertPublicHttpUrl('https://rebind.example/feed', async () => ['::ffff:7f00:1'])

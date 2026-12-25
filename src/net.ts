@@ -56,7 +56,7 @@ function ipv4FromGroups(hi: number, lo: number): string {
 export function isPublicIp(hostname: string, addressType: number): boolean {
     if (addressType === 4) {
         const octets = hostname.split('.').map(Number);
-        const [a, b] = octets;
+        const [a, b, c] = octets;
         if (octets.length !== 4 || octets.some((part) => !Number.isInteger(part) || part < 0 || part > 255)) {
             return false;
         }
@@ -67,7 +67,9 @@ export function isPublicIp(hostname: string, addressType: number): boolean {
             (a === 100 && b >= 64 && b <= 127) ||
             (a === 169 && b === 254) ||
             (a === 172 && b >= 16 && b <= 31) ||
-            (a === 192 && (b === 0 || b === 168)) ||
+            // Only 192.0.0.0/24 and 192.0.2.0/24 are reserved; WordPress.com serves public sites from 192.0.64.0/18.
+            (a === 192 && b === 0 && (c === 0 || c === 2)) ||
+            (a === 192 && b === 168) ||
             (a === 198 && b >= 18 && b <= 19) ||
             a >= 224
         );
